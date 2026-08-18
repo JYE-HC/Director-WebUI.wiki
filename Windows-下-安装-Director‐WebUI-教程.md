@@ -61,7 +61,7 @@ cd Director-WebUI
 
 # 使用
 ## WSL 环境下使用
-Director目录就在 \\wsl.localhost\Ubuntu-24.04\home\你的wsl用户名\softwares\Director-WebUI，涉及到文件操作就去这个目录下。
+Director目录就在 \\\wsl.localhost\Ubuntu-24.04\home\你的wsl用户名\softwares\Director-WebUI，涉及到文件操作就去这个目录下。
 
 日常启动就在 windows 下打开终端，然后输入 
 ```
